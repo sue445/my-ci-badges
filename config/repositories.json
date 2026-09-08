@@ -566,6 +566,15 @@
     ]
   },
   {
+    "repo_url": "https://github.com/sue445/rbpacker",
+    "badges": [
+      {
+        "url": "https://github.com/sue445/rbpacker/actions/workflows/test.yml",
+        "img": "https://github.com/sue445/rbpacker/actions/workflows/test.yml/badge.svg"
+      }
+    ]
+  },
+  {
     "repo_url": "https://github.com/sue445/sashimi_tanpopo",
     "badges": [
       {
